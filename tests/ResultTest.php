@@ -73,6 +73,10 @@ class ResultTest extends TestBase
         $this->assertTrue(count($productSpecifications) > 0);
         $this->assertEquals($productSpecifications[0]['name'], 'Product type');
         $this->assertEquals($productSpecifications[0]['data'], 'Chromebook');
+
+        $this->assertEquals($productSpecifications[3]['name'], 'Processor frequency');
+        $this->assertEquals($productSpecifications[3]['data'], '1.5 GHz');
+        $this->assertEquals($productSpecifications[3]['value'], '1.5');
     }
 
     public function testSpecificationGetterById()
