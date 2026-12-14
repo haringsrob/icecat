@@ -440,6 +440,7 @@ class Result implements ResultInterface
                 $specifications[$key]['feature_id'] = $feature->Feature->{'@attributes'}->ID;
                 $specifications[$key]['name'] = $feature->Feature->Name->{'@attributes'}->Value;
                 $specifications[$key]['data'] = $feature->{'@attributes'}->Presentation_Value;
+                $specifications[$key]['value'] = $feature->{'@attributes'}->Value;
                 $specifications[$key]['spec_id'] = $feature->{'@attributes'}->CategoryFeature_ID;
             }
         }
